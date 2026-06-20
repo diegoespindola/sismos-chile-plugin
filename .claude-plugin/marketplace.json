@@ -1,0 +1,26 @@
+{
+  "name": "sismos-chile-plugin",
+  "owner": {
+    "name": "Diego Espindola",
+    "email": "diego.espindola@gmail.com"
+  },
+  "metadata": {
+    "description": "Marketplace con el plugin sismos-chile para obtener los últimos sismos registrados en Chile"
+  },
+  "plugins": [
+    {
+      "name": "sismos-chile",
+      "source": "./",
+      "description": "Obtiene los últimos sismos registrados en Chile haciendo scraping de sismologia.cl (Centro Sismológico Nacional)",
+      "version": "1.0.0",
+      "author": {
+        "name": "Diego Espindola",
+        "email": "diego.espindola@gmail.com"
+      },
+      "homepage": "https://github.com/diegoespindola/sismos-chile-plugin",
+      "repository": "https://github.com/diegoespindola/sismos-chile-plugin",
+      "license": "MIT",
+      "keywords": ["chile", "sismos", "scraping", "sismologia"]
+    }
+  ]
+}

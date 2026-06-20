@@ -10,13 +10,13 @@ Plugin de Claude Code que agrega una skill para obtener los últimos sismos regi
 claude --plugin-dir /ruta/a/sismos-chile-plugin
 ```
 
-### Desde un marketplace
+### Desde este repo como marketplace
 
-Si este repo está agregado como marketplace (propio o de un tercero):
+Este repo es a la vez el plugin y su propio marketplace (`.claude-plugin/marketplace.json`). Cualquiera puede agregarlo e instalarlo así:
 
 ```
 /plugin marketplace add diegoespindola/sismos-chile-plugin
-/plugin install sismos-chile
+/plugin install sismos-chile@sismos-chile-plugin
 ```
 
 ## Uso
@@ -36,7 +36,8 @@ La skill `sismos-chile` se activa automáticamente y devuelve un JSON con los si
 ```
 sismos-chile-plugin/
 ├── .claude-plugin/
-│   └── plugin.json
+│   ├── plugin.json
+│   └── marketplace.json
 ├── skills/
 │   └── sismos-chile/
 │       ├── SKILL.md
