@@ -1,0 +1,12 @@
+{
+  "name": "sismos-chile",
+  "version": "1.0.0",
+  "description": "Obtiene los últimos sismos registrados en Chile haciendo scraping de sismologia.cl (Centro Sismológico Nacional)",
+  "author": {
+    "name": "Diego Espindola",
+    "email": "diego.espindola@gmail.com"
+  },
+  "repository": "https://github.com/diegoespindola/sismos-chile-plugin",
+  "license": "MIT",
+  "keywords": ["chile", "sismos", "scraping", "sismologia"]
+}
